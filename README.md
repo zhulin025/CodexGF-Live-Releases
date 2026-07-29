@@ -31,8 +31,8 @@ SHA-256 校验文件，不包含 CodexGF Live 的产品源代码。
 
 ### 可选主题
 
-Windows 安装包不再内置大黄蜂和钢铁侠的大体积资源。用户可以在安装器中
-按需下载，安装器会校验固定 SHA-256 后导入本地皮肤库：
+macOS 与 Windows 安装包不再内置大黄蜂和钢铁侠的大体积资源。用户可以在
+皮肤库或 Windows 安装器中按需下载，应用会校验固定 SHA-256 后导入本地皮肤库：
 
 - `bumblebee.codexskin`
 - `ironman-arc-reactor.codexskin`
